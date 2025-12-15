@@ -1,0 +1,10 @@
+.section-title{
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--primary-dark);
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+    padding: 0 10px;
+    z-index: 10;
+}
